@@ -34,12 +34,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- 🚀 Pushed to **[Civic Help Setu](https://github.com/Khushi-agarwal1401/Civic-Help-Setu)** — 1d ago
-- 🌿 Created a branch in **[Civic Help Setu](https://github.com/Khushi-agarwal1401/Civic-Help-Setu)** — 1d ago
-- 🔀 Opened a PR in **[CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE)** — 12h ago
-- 🍴 Forked **[CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE)** — 13h ago
-- 🌿 Created a branch in **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 2d ago
-- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 21h ago
+- 🔀 Opened a PR in **[CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE)** — 1h ago
+- 💬 Commented in **[Hikari](https://github.com/JayDev-27/Hikari)** — 4h ago
+- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 5h ago
+- 🌿 Created a branch in **[Civic Help Setu](https://github.com/Khushi-agarwal1401/Civic-Help-Setu)** — 2d ago
+- 🚀 Pushed to **[Civic Help Setu](https://github.com/Khushi-agarwal1401/Civic-Help-Setu)** — 2d ago
+- 🚀 Pushed to **[AI Resume Analyzer](https://github.com/Khushi-agarwal1401/AI-Resume-Analyzer)** — 2d ago
 <!-- END_SECTION:activity -->
 
 ---
