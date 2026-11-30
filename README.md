@@ -34,12 +34,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 2h ago
-- 🚀 Pushed to **[CAREERFORGE](https://github.com/Khushi-agarwal1401/CAREERFORGE)** — 1d ago
-- 🌿 Created a branch in **[CAREERFORGE](https://github.com/Khushi-agarwal1401/CAREERFORGE)** — 1d ago
-- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 1d ago
-- 🔀 Opened a PR in **[CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE)** — 22h ago
-- 💬 Commented in **[CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE)** — 22h ago
+- ⭐ Starred **[andrej karpathy skills](https://github.com/multica-ai/andrej-karpathy-skills)** — 2h ago
+- 🌿 Created a branch in **[Civic Help Setu](https://github.com/Khushi-agarwal1401/Civic-Help-Setu)** — 3h ago
+- 🔀 Opened a PR in **[Civic Help Setu](https://github.com/GoldRay19/Civic-Help-Setu)** — 3h ago
+- 🚀 Pushed to **[CAREERFORGE](https://github.com/Khushi-agarwal1401/CAREERFORGE)** — 2d ago
+- 🌿 Created a branch in **[CAREERFORGE](https://github.com/Khushi-agarwal1401/CAREERFORGE)** — 2d ago
+- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 2d ago
 <!-- END_SECTION:activity -->
 
 ---
