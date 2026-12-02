@@ -34,12 +34,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- ⭐ Starred **[andrej karpathy skills](https://github.com/multica-ai/andrej-karpathy-skills)** — 2h ago
-- 🌿 Created a branch in **[Civic Help Setu](https://github.com/Khushi-agarwal1401/Civic-Help-Setu)** — 3h ago
-- 🔀 Opened a PR in **[Civic Help Setu](https://github.com/GoldRay19/Civic-Help-Setu)** — 3h ago
-- 🚀 Pushed to **[CAREERFORGE](https://github.com/Khushi-agarwal1401/CAREERFORGE)** — 2d ago
-- 🌿 Created a branch in **[CAREERFORGE](https://github.com/Khushi-agarwal1401/CAREERFORGE)** — 2d ago
-- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 2d ago
+- 🔀 Opened a PR in **[nifty volatility options engine](https://github.com/givemehat/nifty-volatility-options-engine)** — 33m ago
+- 🍴 Forked **[nifty volatility options engine](https://github.com/givemehat/nifty-volatility-options-engine)** — 48m ago
+- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 49m ago
+- 🌿 Created a branch in **[Hikari](https://github.com/Khushi-agarwal1401/Hikari)** — 1d ago
+- 🚀 Pushed to **[Civic Help Setu](https://github.com/Khushi-agarwal1401/Civic-Help-Setu)** — 1d ago
+- 🚀 Pushed to **[Messline](https://github.com/Khushi-agarwal1401/Messline)** — 1d ago
 <!-- END_SECTION:activity -->
 
 ---
