@@ -34,12 +34,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- 🔀 Opened a PR in **[nifty volatility options engine](https://github.com/givemehat/nifty-volatility-options-engine)** — 33m ago
-- 🍴 Forked **[nifty volatility options engine](https://github.com/givemehat/nifty-volatility-options-engine)** — 48m ago
-- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 49m ago
-- 🌿 Created a branch in **[Hikari](https://github.com/Khushi-agarwal1401/Hikari)** — 1d ago
-- 🚀 Pushed to **[Civic Help Setu](https://github.com/Khushi-agarwal1401/Civic-Help-Setu)** — 1d ago
-- 🚀 Pushed to **[Messline](https://github.com/Khushi-agarwal1401/Messline)** — 1d ago
+- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 1d ago
+- 🌿 Created a branch in **[Civic Connect](https://github.com/Khushi-agarwal1401/Civic-Connect)** — 16h ago
+- 🔀 Opened a PR in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 15h ago
+- 🔀 Opened a PR in **[nifty volatility options engine](https://github.com/givemehat/nifty-volatility-options-engine)** — 1d ago
+- 🍴 Forked **[nifty volatility options engine](https://github.com/givemehat/nifty-volatility-options-engine)** — 1d ago
+- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 1d ago
 <!-- END_SECTION:activity -->
 
 ---
