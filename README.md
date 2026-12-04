@@ -34,12 +34,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 1d ago
-- 🌿 Created a branch in **[Civic Connect](https://github.com/Khushi-agarwal1401/Civic-Connect)** — 16h ago
-- 🔀 Opened a PR in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 15h ago
-- 🔀 Opened a PR in **[nifty volatility options engine](https://github.com/givemehat/nifty-volatility-options-engine)** — 1d ago
-- 🍴 Forked **[nifty volatility options engine](https://github.com/givemehat/nifty-volatility-options-engine)** — 1d ago
-- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 1d ago
+- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 1m ago
+- 🔀 Opened a PR in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 8h ago
+- 🍴 Forked **[Memori](https://github.com/MemoriLabs/Memori)** — 22h ago
+- 🌿 Created a branch in **[Civic Connect](https://github.com/Khushi-agarwal1401/Civic-Connect)** — 1d ago
+- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 2d ago
+- 🌿 Created a branch in **[nifty volatility options engine](https://github.com/Khushi-agarwal1401/nifty-volatility-options-engine)** — 2d ago
 <!-- END_SECTION:activity -->
 
 ---
