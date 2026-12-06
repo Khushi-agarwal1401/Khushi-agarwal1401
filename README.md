@@ -34,12 +34,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 1d ago
-- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 1d ago
-- 🔀 Opened a PR in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 1d ago
-- 🍴 Forked **[Memori](https://github.com/MemoriLabs/Memori)** — 1d ago
-- 🌿 Created a branch in **[Civic Connect](https://github.com/Khushi-agarwal1401/Civic-Connect)** — 2d ago
-- 🌿 Created a branch in **[nifty volatility options engine](https://github.com/Khushi-agarwal1401/nifty-volatility-options-engine)** — 3d ago
+- 🚀 Pushed to **[AI DSA Partner](https://github.com/Khushi-agarwal1401/AI-DSA-Partner)** — 1d ago
+- 🚀 Pushed to **[Event Management System](https://github.com/radheshyam-bhati/Event_Management_System)** — 2d ago
+- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 2d ago
+- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 2d ago
+- 🔀 Opened a PR in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 2d ago
+- 🍴 Forked **[Memori](https://github.com/MemoriLabs/Memori)** — 2d ago
 <!-- END_SECTION:activity -->
 
 ---
