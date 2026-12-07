@@ -24,8 +24,8 @@ I'm passionate about building modern web applications, solving challenging probl
 # Currently
 
 <!-- START_SECTION:currently -->
-- 🔭 Working on **AI DSA Partner**
-- 🌱 Learning **TypeScript**, **CSS**, **HTML**
+- 🔭 Working on **ProjectMind**
+- 🌱 Learning **Python**, **TypeScript**, **CSS**
 - 👯 Looking to collaborate on **AI Resume Builder and Analyzer**
 <!-- END_SECTION:currently -->
 
@@ -34,12 +34,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- 🚀 Pushed to **[AI DSA Partner](https://github.com/Khushi-agarwal1401/AI-DSA-Partner)** — 1d ago
-- 🚀 Pushed to **[Event Management System](https://github.com/radheshyam-bhati/Event_Management_System)** — 2d ago
-- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 2d ago
-- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 2d ago
-- 🔀 Opened a PR in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 2d ago
-- 🍴 Forked **[Memori](https://github.com/MemoriLabs/Memori)** — 2d ago
+- 🚀 Pushed to **[AI DSA Partner](https://github.com/Khushi-agarwal1401/AI-DSA-Partner)** — 2d ago
+- 🚀 Pushed to **[Event Management System](https://github.com/radheshyam-bhati/Event_Management_System)** — 3d ago
+- 🚀 Pushed to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 4d ago
+- 💬 Commented in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 3d ago
+- 🔀 Opened a PR in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 3d ago
+- 🍴 Forked **[Memori](https://github.com/MemoriLabs/Memori)** — 4d ago
 <!-- END_SECTION:activity -->
 
 ---
@@ -54,34 +54,34 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 <table>
     <tr>
     <td align="center">
+      <a href="https://github.com/Khushi-agarwal1401/ProjectMind"><b>ProjectMind</b></a><br>
+      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Language&color=F8D847"/>
+    </td>
+    <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/AI-DSA-Partner"><b>AI DSA Partner</b></a><br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/AI-DSA-Partner?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/AI-DSA-Partner?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/AI-DSA-Partner?style=flat-square&label=Language&color=F8D847"/>
     </td>
+    </tr>
+    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer"><b>AI Resume Builder and Analyzer</b></a><br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Language&color=F8D847"/>
     </td>
-    </tr>
-    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/Personal-Portfolio"><b>Personal Portfolio</b></a><br>
       Portfolio<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Language&color=F8D847"/>
     </td>
+    </tr>
+    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/OpenGit"><b>OpenGit</b></a><br>
       AI Open-Source Contribution Manager<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/OpenGit?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/OpenGit?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/OpenGit?style=flat-square&label=Language&color=F8D847"/>
     </td>
-    </tr>
-    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/Grocery_App"><b>Grocery App</b></a><br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Language&color=F8D847"/>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Khushi-agarwal1401/TrustFlow"><b>TrustFlow</b></a><br>
-      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/TrustFlow?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/TrustFlow?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/TrustFlow?style=flat-square&label=Language&color=F8D847"/>
     </td>
     </tr>
 </table>
@@ -95,10 +95,10 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 
 <!-- START_SECTION:stars -->
 1. ⭐ **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 1 ⭐ · CSS
-2. ⭐ **[AI DSA Partner](https://github.com/Khushi-agarwal1401/AI-DSA-Partner)** · TypeScript
-3. ⭐ **[AI Resume Builder and Analyzer](https://github.com/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer)** · TypeScript
-4. ⭐ **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)**
-5. ⭐ **[Grocery App](https://github.com/Khushi-agarwal1401/Grocery_App)** · HTML
+2. ⭐ **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** · Python
+3. ⭐ **[AI DSA Partner](https://github.com/Khushi-agarwal1401/AI-DSA-Partner)** · TypeScript
+4. ⭐ **[AI Resume Builder and Analyzer](https://github.com/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer)** · TypeScript
+5. ⭐ **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)**
 <!-- END_SECTION:stars -->
 
 ---
