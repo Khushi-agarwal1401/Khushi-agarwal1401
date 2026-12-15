@@ -34,12 +34,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- 🚀 Pushed to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 2d ago
-- ⭐ Starred **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 2d ago
-- 💬 Commented in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 3d ago
-- 🚀 Pushed to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 5d ago
-- 🌿 Created a branch in **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 6d ago
-- 📦 Released a version of **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 5d ago
+- 🚀 Pushed to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 3d ago
+- ⭐ Starred **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 3d ago
+- 💬 Commented in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 4d ago
+- 🚀 Pushed to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 6d ago
+- 🌿 Created a branch in **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
+- 📦 Released a version of **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 6d ago
 <!-- END_SECTION:activity -->
 
 ---
