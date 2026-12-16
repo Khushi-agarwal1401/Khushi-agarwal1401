@@ -199,7 +199,7 @@ def time_ago(iso: str) -> str:
     return then.strftime("%b %Y")
 
 
-def fetch_public_events(limit: int = 30) -> list[dict]:
+def fetch_public_events(limit: int = 100) -> list[dict]:
     """Most recent public events for the profile owner."""
     if not OWNER:
         raise SystemExit("GITHUB_REPOSITORY_OWNER is not set.")
@@ -455,9 +455,14 @@ def build_projects_section(owner: str, repos: list[dict]) -> str:
 # ------------------------------------------------------------------ Helpers --
 
 
-def update_section(readme: str, start: str, end: str, content: str) -> str:
+def update_section(
+    readme: str, start: str, end: str, content: str, *, optional: bool = False
+) -> str:
     pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.DOTALL)
     if not pattern.search(readme):
+        if optional:
+            print(f"ℹ️ Skipping optional section {start} (markers not found in README.md).")
+            return readme
         raise SystemExit(
             f"Markers not found in README.md — add {start} … {end} around the section."
         )
@@ -484,7 +489,7 @@ def main() -> None:
     readme = update_section(readme, START_PROJECTS, END_PROJECTS, projects)
     readme = update_section(readme, START_TECHSTACK, END_TECHSTACK, techstack)
     readme = update_section(readme, START_ACTIVITY, END_ACTIVITY, activity)
-    readme = update_section(readme, START_STARS, END_STARS, stars)
+    readme = update_section(readme, START_STARS, END_STARS, stars, optional=True)
 
     with open(README_PATH, "w", encoding="utf-8") as fh:
         fh.write(readme)

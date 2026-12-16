@@ -16,9 +16,9 @@ I'm passionate about building modern web applications, solving challenging probl
 # Currently
 
 <!-- START_SECTION:currently -->
--  Working on **OpenGit** — AI Open-Source Contribution Manager
--  Learning **Python**, **TypeScript**, **CSS**
--  Looking to collaborate on **AI Resume Builder and Analyzer**
+- 🔭 Working on **Personal Portfolio** — Portfolio
+- 🌱 Learning **JavaScript**, **TypeScript**, **Python**
+- 👯 Looking to collaborate on open-source projects
 <!-- END_SECTION:currently -->
 
 ---
@@ -26,12 +26,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
- Pushed to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 3d ago
- Starred **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 3d ago
- Commented in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 4d ago
-Pushed to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 6d ago
-Created a branch in **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
- Released a version of **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 6d ago
+- ⭐ Starred **[graftcode demos](https://github.com/grft-dev/graftcode-demos)** — 5h ago
+- 🚀 Pushed to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 4d ago
+- ⭐ Starred **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 4d ago
+- 💬 Commented in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 6d ago
+- 🚀 Pushed to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
+- 🌿 Created a branch in **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
 <!-- END_SECTION:activity -->
 
 ---
@@ -46,12 +46,24 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 <table>
     <tr>
     <td align="center">
+      <a href="https://github.com/Khushi-agarwal1401/Personal-Portfolio"><b>Personal Portfolio</b></a><br>
+      Portfolio<br>
+      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Language&color=F8D847"/>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Khushi-agarwal1401/Organo"><b>Organo</b></a><br>
+      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Organo?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Organo?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Organo?style=flat-square&label=Language&color=F8D847"/>
+    </td>
+    </tr>
+    <tr>
+    <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/OpenGit"><b>OpenGit</b></a><br>
       AI Open-Source Contribution Manager<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/OpenGit?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/OpenGit?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/OpenGit?style=flat-square&label=Language&color=F8D847"/>
     </td>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/ProjectMind"><b>ProjectMind</b></a><br>
+      ProjectMind is a Python CLI for checking whether a software change has…<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Language&color=F8D847"/>
     </td>
     </tr>
@@ -65,25 +77,10 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Language&color=F8D847"/>
     </td>
     </tr>
-    <tr>
-    <td align="center">
-      <a href="https://github.com/Khushi-agarwal1401/Personal-Portfolio"><b>Personal Portfolio</b></a><br>
-      Portfolio<br>
-      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Language&color=F8D847"/>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Khushi-agarwal1401/Grocery_App"><b>Grocery App</b></a><br>
-      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Language&color=F8D847"/>
-    </td>
-    </tr>
 </table>
 
 </div>
 <!-- END_SECTION:projects -->
-
----
-
-
 
 ---
 
@@ -135,8 +132,7 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 
 <img src="https://streak-stats.demolab.com?user=Khushi-agarwal1401&theme=transparent&hide_border=true&ring=E75480&fire=E75480"/>
 
-<br><br>
-
+</div>
 
 ---
 
