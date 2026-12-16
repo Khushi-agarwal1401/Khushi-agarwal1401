@@ -1,14 +1,6 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Khushi-agarwal1401/Khushi-agarwal1401/main/banner.svg" width="100%"/>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Khushi-agarwal1401&color=E75480&style=flat-square&label=Profile+Views"/>
-
+  <img src="./Khushi-GitHub-Intro.gif" width="100%" alt="Khushi Agarwal, full-stack web developer. I build practical web apps and welcome contributions."/>
 </div>
-
----
 
 # About Me
 
@@ -16,17 +8,17 @@ I'm **Khushi Munna Kumar Agarwal**, a B.Tech Computer Science student at **PW In
 
 I'm passionate about building modern web applications, solving challenging problems, and contributing to open source. I'm interested in developing innovative technology solutions and working towar[...]
 
-- 💻 Full-Stack Web Developer (Frontend + Backend)
-- 🚀 Building practical, real-world web applications
+-  Full-Stack Web Developer (Frontend + Backend)
+-  Building practical, real-world web applications
 
 ---
 
 # Currently
 
 <!-- START_SECTION:currently -->
-- 🔭 Working on **Organo**
-- 🌱 Learning **TypeScript**, **Python**
-- 👯 Looking to collaborate on **AI Resume Builder and Analyzer**
+-  Working on **OpenGit** — AI Open-Source Contribution Manager
+-  Learning **Python**, **TypeScript**, **CSS**
+-  Looking to collaborate on **AI Resume Builder and Analyzer**
 <!-- END_SECTION:currently -->
 
 ---
@@ -34,12 +26,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- 🚀 Pushed to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 4d ago
-- ⭐ Starred **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 4d ago
-- 💬 Commented in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 5d ago
-- 🚀 Pushed to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
-- 🌿 Created a branch in **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
-- 📦 Released a version of **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
+ Pushed to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 3d ago
+ Starred **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 3d ago
+ Commented in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 4d ago
+Pushed to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 6d ago
+Created a branch in **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
+ Released a version of **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 6d ago
 <!-- END_SECTION:activity -->
 
 ---
@@ -54,35 +46,34 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 <table>
     <tr>
     <td align="center">
-      <a href="https://github.com/Khushi-agarwal1401/Organo"><b>Organo</b></a><br>
-      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Organo?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Organo?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Organo?style=flat-square&label=Language&color=F8D847"/>
-    </td>
-    <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/OpenGit"><b>OpenGit</b></a><br>
       AI Open-Source Contribution Manager<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/OpenGit?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/OpenGit?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/OpenGit?style=flat-square&label=Language&color=F8D847"/>
     </td>
-    </tr>
-    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/ProjectMind"><b>ProjectMind</b></a><br>
-      ProjectMind is a Python CLI for checking whether a software change has…<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Language&color=F8D847"/>
     </td>
+    </tr>
+    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/AI-DSA-Partner"><b>AI DSA Partner</b></a><br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/AI-DSA-Partner?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/AI-DSA-Partner?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/AI-DSA-Partner?style=flat-square&label=Language&color=F8D847"/>
     </td>
-    </tr>
-    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer"><b>AI Resume Builder and Analyzer</b></a><br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Language&color=F8D847"/>
     </td>
+    </tr>
+    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/Personal-Portfolio"><b>Personal Portfolio</b></a><br>
       Portfolio<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Language&color=F8D847"/>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Khushi-agarwal1401/Grocery_App"><b>Grocery App</b></a><br>
+      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Language&color=F8D847"/>
     </td>
     </tr>
 </table>
@@ -92,15 +83,7 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 
 ---
 
-# Most Starred Repos
 
-<!-- START_SECTION:stars -->
-1. ⭐ **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 1 ⭐ · CSS
-2. ⭐ **[Organo](https://github.com/Khushi-agarwal1401/Organo)** · TypeScript
-3. ⭐ **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** · Python
-4. ⭐ **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** · Python
-5. ⭐ **[AI DSA Partner](https://github.com/Khushi-agarwal1401/AI-DSA-Partner)** · TypeScript
-<!-- END_SECTION:stars -->
 
 ---
 
@@ -154,44 +137,6 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 
 <br><br>
 
-<!-- Contribution Snake Game: an animated snake eats the contribution squares -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Khushi-agarwal1401/Khushi-agarwal1401/main/dist/github-contribution-grid-snake-dark.svg"/>
-  <img alt="GitHub contribution snake game" src="https://raw.githubusercontent.com/Khushi-agarwal1401/Khushi-agarwal1401/main/dist/github-contribution-grid-snake.svg"/>
-</picture>
-
-<br><br>
-
-<a href="https://abozanona.github.io/pacman-contribution-graph/">
-<img alt="Play Pac-Man on your contribution graph" src="https://img.shields.io/badge/Play%20Pac%20Man%20on%20your%20Contribution%20Graph-E75480?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-# GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-trophies.vercel.app/?username=Khushi-agarwal1401&theme=radical&no-frame=true&no-bg=true&margin-w=15"/>
-
-</div>
-
----
-
-# Achievements
-
-<div align="center">
-
-<a href="https://hacktoberfest.com/">
-<img src="https://img.shields.io/badge/Hacktoberfest-183D5D?style=for-the-badge&logo=digitalocean&logoColor=white"/>
-</a>
-
-
-<div><a href="https://cloud.layer5.io/user/9fe9d401-ac25-4224-a175-25cd71338513?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
-
-</div>
 
 ---
 
@@ -229,10 +174,10 @@ I'm always open to discussing new ideas, collaborations, and opportunities. Feel
 
 <br><br>
 
-Thanks for visiting my profile — let's build something impactful together! 🚀
+Thanks for visiting my profile — let's build something impactful together! 
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=14,17,18,24,30"/>
+<img src="./Khushi-Animated-Footer.gif" width="100%" alt="Let’s build something useful. A blue circuit comes to life and assembles a chip."/>
 
 </div>
