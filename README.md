@@ -24,8 +24,8 @@ I'm passionate about building modern web applications, solving challenging probl
 # Currently
 
 <!-- START_SECTION:currently -->
-- 🔭 Working on **OpenGit** — AI Open-Source Contribution Manager
-- 🌱 Learning **Python**, **TypeScript**, **CSS**
+- 🔭 Working on **Organo**
+- 🌱 Learning **TypeScript**, **Python**
 - 👯 Looking to collaborate on **AI Resume Builder and Analyzer**
 <!-- END_SECTION:currently -->
 
@@ -34,12 +34,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- 🚀 Pushed to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 3d ago
-- ⭐ Starred **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 3d ago
-- 💬 Commented in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 4d ago
-- 🚀 Pushed to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 6d ago
+- 🚀 Pushed to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 4d ago
+- ⭐ Starred **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 4d ago
+- 💬 Commented in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 5d ago
+- 🚀 Pushed to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
 - 🌿 Created a branch in **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
-- 📦 Released a version of **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 6d ago
+- 📦 Released a version of **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
 <!-- END_SECTION:activity -->
 
 ---
@@ -54,34 +54,35 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 <table>
     <tr>
     <td align="center">
+      <a href="https://github.com/Khushi-agarwal1401/Organo"><b>Organo</b></a><br>
+      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Organo?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Organo?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Organo?style=flat-square&label=Language&color=F8D847"/>
+    </td>
+    <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/OpenGit"><b>OpenGit</b></a><br>
       AI Open-Source Contribution Manager<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/OpenGit?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/OpenGit?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/OpenGit?style=flat-square&label=Language&color=F8D847"/>
     </td>
-    <td align="center">
-      <a href="https://github.com/Khushi-agarwal1401/ProjectMind"><b>ProjectMind</b></a><br>
-      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Language&color=F8D847"/>
-    </td>
     </tr>
     <tr>
+    <td align="center">
+      <a href="https://github.com/Khushi-agarwal1401/ProjectMind"><b>ProjectMind</b></a><br>
+      ProjectMind is a Python CLI for checking whether a software change has…<br>
+      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Language&color=F8D847"/>
+    </td>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/AI-DSA-Partner"><b>AI DSA Partner</b></a><br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/AI-DSA-Partner?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/AI-DSA-Partner?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/AI-DSA-Partner?style=flat-square&label=Language&color=F8D847"/>
     </td>
+    </tr>
+    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer"><b>AI Resume Builder and Analyzer</b></a><br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer?style=flat-square&label=Language&color=F8D847"/>
     </td>
-    </tr>
-    <tr>
     <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/Personal-Portfolio"><b>Personal Portfolio</b></a><br>
       Portfolio<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Language&color=F8D847"/>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Khushi-agarwal1401/Grocery_App"><b>Grocery App</b></a><br>
-      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Grocery_App?style=flat-square&label=Language&color=F8D847"/>
     </td>
     </tr>
 </table>
@@ -95,10 +96,10 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 
 <!-- START_SECTION:stars -->
 1. ⭐ **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 1 ⭐ · CSS
-2. ⭐ **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** · Python
-3. ⭐ **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** · Python
-4. ⭐ **[AI DSA Partner](https://github.com/Khushi-agarwal1401/AI-DSA-Partner)** · TypeScript
-5. ⭐ **[AI Resume Builder and Analyzer](https://github.com/Khushi-agarwal1401/AI-Resume-Builder-and-Analyzer)** · TypeScript
+2. ⭐ **[Organo](https://github.com/Khushi-agarwal1401/Organo)** · TypeScript
+3. ⭐ **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** · Python
+4. ⭐ **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** · Python
+5. ⭐ **[AI DSA Partner](https://github.com/Khushi-agarwal1401/AI-DSA-Partner)** · TypeScript
 <!-- END_SECTION:stars -->
 
 ---
