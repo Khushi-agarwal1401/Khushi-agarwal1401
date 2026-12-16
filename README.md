@@ -16,9 +16,9 @@ I'm passionate about building modern web applications, solving challenging probl
 # Currently
 
 <!-- START_SECTION:currently -->
-- 🔭 Working on **Personal Portfolio** — Portfolio
-- 🌱 Learning **JavaScript**, **TypeScript**, **Python**
-- 👯 Looking to collaborate on open-source projects
+- <img src="https://img.shields.io/badge/Working_on-E75480?style=flat-square&logo=github&logoColor=white" alt="Working on" valign="middle"/> **Personal Portfolio** — Portfolio
+- <img src="https://img.shields.io/badge/Learning-BF91FF?style=flat-square&logo=readthedocs&logoColor=white" alt="Learning" valign="middle"/> **JavaScript**, **TypeScript**, **Python**
+- <img src="https://img.shields.io/badge/Collaborating-F8D847?style=flat-square&logo=github&logoColor=181717" alt="Collaborating" valign="middle"/> on open-source projects
 <!-- END_SECTION:currently -->
 
 ---
@@ -26,12 +26,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- ⭐ Starred **[graftcode demos](https://github.com/grft-dev/graftcode-demos)** — 5h ago
-- 🚀 Pushed to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 4d ago
-- ⭐ Starred **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 4d ago
-- 💬 Commented in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 6d ago
-- 🚀 Pushed to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
-- 🌿 Created a branch in **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
+- <img src="https://img.shields.io/badge/Starred-F8D847?style=flat-square&logo=github&logoColor=181717" alt="Starred" valign="middle"/> **[graftcode demos](https://github.com/grft-dev/graftcode-demos)** — 6h ago
+- <img src="https://img.shields.io/badge/Pushed-E75480?style=flat-square&logo=git&logoColor=white" alt="Pushed" valign="middle"/> to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 5d ago
+- <img src="https://img.shields.io/badge/Starred-F8D847?style=flat-square&logo=github&logoColor=181717" alt="Starred" valign="middle"/> **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 4d ago
+- <img src="https://img.shields.io/badge/Commented-BF91FF?style=flat-square&logo=github&logoColor=white" alt="Commented" valign="middle"/> in **[Civic Connect](https://github.com/chhavikant03/Civic-Connect)** — 6d ago
+- <img src="https://img.shields.io/badge/Pushed-E75480?style=flat-square&logo=git&logoColor=white" alt="Pushed" valign="middle"/> to **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
+- <img src="https://img.shields.io/badge/New_Branch-BF91FF?style=flat-square&logo=git&logoColor=white" alt="New Branch" valign="middle"/> in **[ProjectMind](https://github.com/Khushi-agarwal1401/ProjectMind)** — 1w ago
 <!-- END_SECTION:activity -->
 
 ---

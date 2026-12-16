@@ -36,6 +36,7 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -132,23 +133,39 @@ def summarize_repo(repo: dict) -> str:
     return f"**{name}**"
 
 
+def action_badge(label: str, color: str, logo: str = "github") -> str:
+    """Render a flat-square shields.io badge matching the profile palette."""
+    escaped = label.replace("-", "--").replace("_", "__").replace(" ", "_")
+    encoded = urllib.parse.quote(escaped, safe="_")
+    logo_color = "181717" if color.upper() == "F8D847" else "white"
+    url = (
+        f"https://img.shields.io/badge/{encoded}-{color}"
+        f"?style=flat-square&logo={logo}&logoColor={logo_color}"
+    )
+    alt = html.escape(label, quote=True)
+    return f'<img src="{url}" alt="{alt}" valign="middle"/>'
+
+
 # ---------------------------------------------------------------- Currently --
 
 
 def build_currently_section(repos: list[dict]) -> str:
+    working_badge = action_badge("Working on", "E75480", "github")
+    learning_badge = action_badge("Learning", "BF91FF", "readthedocs")
+    collab_badge = action_badge("Collaborating", "F8D847", "github")
+
     if not repos:
         return "\n".join(
             [
-                "- 🔭 Working on **new projects**",
-                "- 🌱 Learning **new technologies**",
-                "- 👯 Looking to collaborate on open-source projects",
+                f"- {working_badge} **new projects**",
+                f"- {learning_badge} **new technologies**",
+                f"- {collab_badge} on open-source projects",
             ]
         )
 
-    # 🔭 Working on: most recently pushed repo
-    working = f"- 🔭 Working on {summarize_repo(repos[0])}"
+    working = f"- {working_badge} {summarize_repo(repos[0])}"
 
-    # 🌱 Learning: unique primary languages of the recent repos
+    # Learning: unique primary languages of the recent repos
     langs: list[str] = []
     for repo in repos:
         lang = (repo.get("language") or "").strip()
@@ -157,11 +174,11 @@ def build_currently_section(repos: list[dict]) -> str:
         if len(langs) >= MAX_LANGS:
             break
     if langs:
-        learning = f"- 🌱 Learning **{'**, **'.join(langs)}**"
+        learning = f"- {learning_badge} **{'**, **'.join(langs)}**"
     else:
-        learning = "- 🌱 Learning **new technologies**"
+        learning = f"- {learning_badge} **new technologies**"
 
-    # 👯 Collaborating: recent repos that have open issues
+    # Collaborating: recent repos that have open issues
     open_issue_repos = [
         repo for repo in repos if (repo.get("open_issues_count") or 0) > 0
     ]
@@ -169,9 +186,9 @@ def build_currently_section(repos: list[dict]) -> str:
         names = ", ".join(
             f"**{pretty_name(repo)}**" for repo in open_issue_repos[:3]
         )
-        collaborating = f"- 👯 Looking to collaborate on {names}"
+        collaborating = f"- {collab_badge} on {names}"
     else:
-        collaborating = "- 👯 Looking to collaborate on open-source projects"
+        collaborating = f"- {collab_badge} on open-source projects"
 
     return "\n".join([working, learning, collaborating])
 
@@ -222,41 +239,46 @@ def activity_line(event: dict) -> str | None:
 
     if event_type == "PushEvent":
         commits = payload.get("size") or len(payload.get("commits") or [])
+        badge = action_badge("Pushed", "E75480", "git")
         if commits and commits > 1:
-            verb = f"Pushed {commits} commits to"
-        else:
-            verb = "Pushed to"
-        return f"- 🚀 {verb} {repo_link} — {when}"
+            return f"- {badge} {commits} commits to {repo_link} — {when}"
+        return f"- {badge} to {repo_link} — {when}"
     if event_type == "WatchEvent":
-        return f"- ⭐ Starred {repo_link} — {when}"
+        return f"- {action_badge('Starred', 'F8D847', 'github')} {repo_link} — {when}"
     if event_type == "ForkEvent":
-        return f"- 🍴 Forked {repo_link} — {when}"
+        return f"- {action_badge('Forked', 'BF91FF', 'git')} {repo_link} — {when}"
     if event_type == "CreateEvent":
         ref_type = payload.get("ref_type", "repository")
         if ref_type == "repository":
-            return f"- 🎉 Created {repo_link} — {when}"
-        return f"- 🌿 Created a {ref_type} in {repo_link} — {when}"
+            return f"- {action_badge('Created Repo', 'E75480', 'github')} {repo_link} — {when}"
+        badge = action_badge(f"New {ref_type.title()}", "BF91FF", "git")
+        return f"- {badge} in {repo_link} — {when}"
     if event_type == "ReleaseEvent":
-        return f"- 📦 Released a version of {repo_link} — {when}"
+        return f"- {action_badge('Released', 'E75480', 'github')} {repo_link} — {when}"
     if event_type == "PullRequestEvent":
         action = payload.get("action", "")
         if action == "opened":
-            return f"- 🔀 Opened a PR in {repo_link} — {when}"
+            return f"- {action_badge('Opened PR', 'BF91FF', 'git')} in {repo_link} — {when}"
         if action == "closed":
             merged = (payload.get("pull_request") or {}).get("merged", False)
-            return f"- ✅ Merged a PR in {repo_link} — {when}" if merged else f"- 🔀 Closed a PR in {repo_link} — {when}"
+            badge = (
+                action_badge("Merged PR", "E75480", "git")
+                if merged
+                else action_badge("Closed PR", "BF91FF", "git")
+            )
+            return f"- {badge} in {repo_link} — {when}"
         return None
     if event_type == "IssuesEvent":
         action = payload.get("action", "")
         if action == "opened":
-            return f"- 🐛 Opened an issue in {repo_link} — {when}"
+            return f"- {action_badge('Opened Issue', 'F8D847', 'github')} in {repo_link} — {when}"
         if action == "closed":
-            return f"- ✅ Closed an issue in {repo_link} — {when}"
+            return f"- {action_badge('Closed Issue', 'E75480', 'github')} in {repo_link} — {when}"
         return None
     if event_type == "IssueCommentEvent":
-        return f"- 💬 Commented in {repo_link} — {when}"
+        return f"- {action_badge('Commented', 'BF91FF', 'github')} in {repo_link} — {when}"
     if event_type in ("PullRequestReviewEvent", "PullRequestReviewCommentEvent"):
-        return f"- 👀 Reviewed a PR in {repo_link} — {when}"
+        return f"- {action_badge('Reviewed PR', 'BF91FF', 'git')} in {repo_link} — {when}"
     return None
 
 
