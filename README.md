@@ -26,12 +26,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- <img src="https://img.shields.io/badge/Pushed-E75480?style=flat-square&logo=git&logoColor=white" alt="Pushed" valign="middle"/> to **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 1d ago
-- <img src="https://img.shields.io/badge/Commented-BF91FF?style=flat-square&logo=github&logoColor=white" alt="Commented" valign="middle"/> in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 19h ago
+- <img src="https://img.shields.io/badge/Opened_PR-BF91FF?style=flat-square&logo=git&logoColor=white" alt="Opened PR" valign="middle"/> in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 2h ago
+- <img src="https://img.shields.io/badge/Commented-BF91FF?style=flat-square&logo=github&logoColor=white" alt="Commented" valign="middle"/> in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 4h ago
+- <img src="https://img.shields.io/badge/New_Branch-BF91FF?style=flat-square&logo=git&logoColor=white" alt="New Branch" valign="middle"/> in **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 1d ago
+- <img src="https://img.shields.io/badge/Pushed-E75480?style=flat-square&logo=git&logoColor=white" alt="Pushed" valign="middle"/> to **[Personal Portfolio](https://github.com/Khushi-agarwal1401/Personal-Portfolio)** — 2d ago
 - <img src="https://img.shields.io/badge/Pushed-E75480?style=flat-square&logo=git&logoColor=white" alt="Pushed" valign="middle"/> to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 1d ago
-- <img src="https://img.shields.io/badge/Opened_PR-BF91FF?style=flat-square&logo=git&logoColor=white" alt="Opened PR" valign="middle"/> in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 22h ago
 - <img src="https://img.shields.io/badge/Starred-F8D847?style=flat-square&logo=github&logoColor=181717" alt="Starred" valign="middle"/> **[graftcode demos](https://github.com/grft-dev/graftcode-demos)** — 2d ago
-- <img src="https://img.shields.io/badge/Pushed-E75480?style=flat-square&logo=git&logoColor=white" alt="Pushed" valign="middle"/> to **[OpenGit](https://github.com/Khushi-agarwal1401/OpenGit)** — 6d ago
 <!-- END_SECTION:activity -->
 
 ---
