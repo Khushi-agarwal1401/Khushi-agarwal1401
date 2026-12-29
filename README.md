@@ -16,8 +16,8 @@ I'm passionate about building modern web applications, solving challenging probl
 # Currently
 
 <!-- START_SECTION:currently -->
-- <img src="https://img.shields.io/badge/Working_on-E75480?style=flat-square&logo=github&logoColor=white" alt="Working on" valign="middle"/> **ProjectMind** — ProjectMind is a Python CLI for checking whether a software change…
-- <img src="https://img.shields.io/badge/Learning-BF91FF?style=flat-square&logo=readthedocs&logoColor=white" alt="Learning" valign="middle"/> **Python**, **JavaScript**, **TypeScript**
+- <img src="https://img.shields.io/badge/Working_on-E75480?style=flat-square&logo=github&logoColor=white" alt="Working on" valign="middle"/> **Personal Portfolio** — Portfolio
+- <img src="https://img.shields.io/badge/Learning-BF91FF?style=flat-square&logo=readthedocs&logoColor=white" alt="Learning" valign="middle"/> **JavaScript**, **Python**, **TypeScript**
 - <img src="https://img.shields.io/badge/Collaborating-F8D847?style=flat-square&logo=github&logoColor=181717" alt="Collaborating" valign="middle"/> on open-source projects
 <!-- END_SECTION:currently -->
 
@@ -26,12 +26,12 @@ I'm passionate about building modern web applications, solving challenging probl
 # Recent GitHub Activity
 
 <!-- START_SECTION:activity -->
-- <img src="https://img.shields.io/badge/Pushed-E75480?style=flat-square&logo=git&logoColor=white" alt="Pushed" valign="middle"/> to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 1d ago
-- <img src="https://img.shields.io/badge/New_Branch-BF91FF?style=flat-square&logo=git&logoColor=white" alt="New Branch" valign="middle"/> in **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 2d ago
-- <img src="https://img.shields.io/badge/Commented-BF91FF?style=flat-square&logo=github&logoColor=white" alt="Commented" valign="middle"/> in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 1d ago
-- <img src="https://img.shields.io/badge/Starred-F8D847?style=flat-square&logo=github&logoColor=181717" alt="Starred" valign="middle"/> **[superplane](https://github.com/superplanehq/superplane)** — 1d ago
-- <img src="https://img.shields.io/badge/Opened_PR-BF91FF?style=flat-square&logo=git&logoColor=white" alt="Opened PR" valign="middle"/> in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 2d ago
-- <img src="https://img.shields.io/badge/Commented-BF91FF?style=flat-square&logo=github&logoColor=white" alt="Commented" valign="middle"/> in **[HealthGuard main](https://github.com/chetanr-25/HealthGuard-main)** — 4d ago
+- <img src="https://img.shields.io/badge/Pushed-E75480?style=flat-square&logo=git&logoColor=white" alt="Pushed" valign="middle"/> to **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 2d ago
+- <img src="https://img.shields.io/badge/New_Branch-BF91FF?style=flat-square&logo=git&logoColor=white" alt="New Branch" valign="middle"/> in **[PetSathi](https://github.com/Khushi-agarwal1401/PetSathi)** — 3d ago
+- <img src="https://img.shields.io/badge/Commented-BF91FF?style=flat-square&logo=github&logoColor=white" alt="Commented" valign="middle"/> in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 2d ago
+- <img src="https://img.shields.io/badge/Starred-F8D847?style=flat-square&logo=github&logoColor=181717" alt="Starred" valign="middle"/> **[superplane](https://github.com/superplanehq/superplane)** — 2d ago
+- <img src="https://img.shields.io/badge/Opened_PR-BF91FF?style=flat-square&logo=git&logoColor=white" alt="Opened PR" valign="middle"/> in **[PetSathi](https://github.com/Riya-Kharade/PetSathi)** — 3d ago
+- <img src="https://img.shields.io/badge/Commented-BF91FF?style=flat-square&logo=github&logoColor=white" alt="Commented" valign="middle"/> in **[HealthGuard main](https://github.com/chetanr-25/HealthGuard-main)** — 5d ago
 <!-- END_SECTION:activity -->
 
 ---
@@ -46,14 +46,14 @@ Here are some of the projects I've built, with live stats. Feel free to explore,
 <table>
     <tr>
     <td align="center">
-      <a href="https://github.com/Khushi-agarwal1401/ProjectMind"><b>ProjectMind</b></a><br>
-      ProjectMind is a Python CLI for checking whether a software change has…<br>
-      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Language&color=F8D847"/>
-    </td>
-    <td align="center">
       <a href="https://github.com/Khushi-agarwal1401/Personal-Portfolio"><b>Personal Portfolio</b></a><br>
       Portfolio<br>
       <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/Personal-Portfolio?style=flat-square&label=Language&color=F8D847"/>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Khushi-agarwal1401/ProjectMind"><b>ProjectMind</b></a><br>
+      ProjectMind is a Python CLI for checking whether a software change has…<br>
+      <img src="https://img.shields.io/github/stars/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Stars&color=E75480"/><img src="https://img.shields.io/github/forks/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Forks&color=BF91FF"/><img src="https://img.shields.io/github/languages/top/Khushi-agarwal1401/ProjectMind?style=flat-square&label=Language&color=F8D847"/>
     </td>
     </tr>
     <tr>
